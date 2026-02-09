@@ -1,0 +1,68 @@
+# PostgreSQL Conference Talk Tags
+# 各talkのMarkdownではここに定義されたタグのみを使用すること
+
+# Core / Internals
+- internals
+- storage
+- wal
+- vacuum
+- catalog
+- planner
+- executor
+
+# Performance
+- performance
+- query-optimization
+- indexing
+- partitioning
+- connection-pooling
+- caching
+
+# Replication & HA
+- replication
+- logical-replication
+- high-availability
+- failover
+
+# Operations
+- monitoring
+- backup-recovery
+- upgrade
+- migration
+- configuration
+- cloud
+
+# Security
+- security
+- authentication
+- encryption
+- row-level-security
+
+# Development
+- extensions
+- pl-pgsql
+- foreign-data-wrapper
+- developer-experience
+- sql
+- client-drivers
+
+# Data & Analytics
+- data-modeling
+- json
+- full-text-search
+- geospatial
+- time-series
+- analytics
+
+# Ecosystem
+- tools
+- testing
+- ci-cd
+- containers
+- kubernetes
+
+# Community
+- community
+- case-study
+- best-practices
+- new-features
